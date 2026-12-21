@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="348" viewBox="0 0 620 290" role="img" aria-labelledby="title description">
+  <title id="title">An Athene command with one argument</title>
+  <desc id="description">The custom command /walk src/cli.ts gives the template Explain $1 the argument src/cli.ts. The resulting prompt is Explain src/cli.ts.</desc>
+  <style>
+    svg { --paper:#fbfaf8; --ink:#16191f; --edge:#d7dfdc; --accent:#046649; --tint:#d6f5e7; --wire:#078461; --soft:#e7ece7; }
+    @media (prefers-color-scheme: dark) {
+      svg { --paper:#161e22; --ink:#f4f7f5; --edge:#38474b; --accent:#85efc6; --tint:#143f36; --wire:#52d9a7; --soft:#233034; }
+    }
+    text { font: 600 27px "SFMono-Regular", Consolas, "Liberation Mono", monospace; fill:var(--ink); }
+    .argument { fill:var(--accent); }
+    .path { fill:none; stroke:var(--wire); stroke-linejoin:round; stroke-linecap:round; stroke-width:2.5; }
+    .icon { fill:none; stroke:var(--ink); stroke-linejoin:round; stroke-linecap:round; stroke-width:2.6; }
+  </style>
+  <rect x="1" y="1" width="618" height="288" rx="22" fill="var(--paper)" stroke="var(--edge)" stroke-width="2"/>
+
+  <!-- The first argument passes through the placeholder into the prompt. -->
+  <g class="icon">
+    <path d="m31 41 10 10-10 10m14 0h13"/>
+    <path d="M34 126v-7h14l8 8v21H34zm14-7v9h8m-16 6h10m-10 6h7"/>
+  </g>
+  <rect x="187" y="28" width="187" height="46" rx="9" fill="var(--tint)"/>
+  <text x="77" y="60">/walk<tspan class="argument" x="199">src/cli.ts</tspan></text>
+  <path class="path" d="M279 77v5q0 9-9 9h-28q-9 0-9 9v5m-6-6 6 6 6-6"/>
+  <rect x="206" y="111" width="55" height="46" rx="9" fill="var(--tint)"/>
+  <text x="77" y="143">Explain<tspan class="argument" x="217">$1</tspan></text>
+  <path class="path" d="M233 161v9q0 9 9 9h45q9 0 9 9v18m-6-6 6 6 6-6"/>
+
+  <!-- Prompt -->
+  <rect x="18" y="193" width="584" height="79" rx="14" fill="#103b33"/>
+  <path d="M31 222h26v18H43l-8 6v-6h-4zm7 7h12m-12 5h7" fill="none" stroke="#adf3d6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M296 193v13m-6-6 6 6 6-6" fill="none" stroke="#80edc2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="77" y="242" style="fill:#fff">Explain<tspan x="210" style="fill:#80edc2">src/cli.ts</tspan></text>
+  <path d="M382 219v27" stroke="#80edc2" stroke-width="3"/>
+
+  <!-- A little owl on an olive branch -->
+  <g transform="translate(406 14)">
+    <circle cx="104" cy="84" r="77" fill="var(--soft)"/>
+    <path d="M23 182q66-4 142-27 22-6 30-16m-34 18q11-12 11-25" fill="none" stroke="#886944" stroke-width="6" stroke-linecap="round"/>
+    <path d="M172 139q-10-22 11-37 6 25-11 37m5 15q8-20 26-17-4 17-26 17m-9 2q20-1 26 15-19 3-26-15M35 179q-21 0-26-20 19 2 26 20" fill="#10b981"/>
+    <path d="M42 93Q26 63 37 17l39 21q24-10 48-6l34-23q8 29-2 59c15 24 6 79-5 96l-31-8q-16 23-43 11c-31-8-45-35-35-74Z" fill="#123e39"/>
+    <path d="M51 98q-13 34 17 61l-18-5q-24-18-17-48Z" fill="#06835e"/>
+    <path d="M63 91q-18 55 19 76 26 11 42-13l6-54Z" fill="#f4e9c9"/>
+    <path d="M110 101q35-17 44 9 2 27-5 53-36-15-39-62" fill="#087b5c"/>
+    <path d="M124 112q3 15 17 23m-6-29q1 9 10 14m-24 12q3 8 13 14" stroke="#46d3a0" fill="none" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="m73 123 6 5 6-6m6 13 6 5 6-6m-28 10 6 5 6-6" stroke="#bd9f69" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <g transform="rotate(-7 94 76)">
+      <path d="M41 44q28-7 52 16 26-24 54-16-6 7-5 15 23 44-49 60Q24 103 46 60Z" fill="#fcf5de"/>
+      <g stroke="#123e39" stroke-width="5" fill="#f5c465">
+        <circle cx="68" cy="76" r="21"/>
+        <circle cx="119" cy="76" r="21"/>
+      </g>
+      <g fill="#142b2b">
+        <circle cx="64" cy="78" r="12"/>
+        <circle cx="115" cy="78" r="12"/>
+      </g>
+      <g fill="white">
+        <circle cx="60" cy="73" r="4"/>
+        <circle cx="111" cy="73" r="4"/>
+      </g>
+      <path d="m85 91 9-7 9 7-9 14Z" fill="#c57a1f"/>
+    </g>
+    <path d="M74 174q0-13 9-3m-2 2q2-12 8-3m21-1q-1-13 8-4m-1 2q2-11 8-4" stroke="#f5bf55" fill="none" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
