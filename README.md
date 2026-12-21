@@ -10,6 +10,17 @@ effort tiers so you only pay latency when the task is hard.
 > Thesis: the better closed-source gets, the better open-source gets right behind it.
 > Frontier *feel* comes from orchestration — routing, tools, verification — not model size.
 
+## Make a slash command
+
+![A little owl follows /walk src/cli.ts as the first argument replaces $1 in Explain $1 to form the prompt Explain src/cli.ts.](docs/walk.svg)
+
+Save `Explain $1` in `.athene/commands/walk.md` at the root of this repository.
+Start an interactive session with `athene`, run `/commands` to check that
+`/walk` appears, then type `/walk src/cli.ts`.
+
+The [command loader](src/commands.ts) uses `$1` for the first word.
+Use `$ARGUMENTS` to pass the entire phrase.
+
 ## Quick start
 
 ```bash
